@@ -61,7 +61,3 @@ Make sure your network allows connections to GitHub endpoints (`github.com` and 
 </details>
 
 ---
-
-<p align="center">
-  <sub>Synapse X Project • 2026 • Made with ❤️ for the community</sub>
-</p>
