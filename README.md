@@ -1,17 +1,18 @@
-# ⚡ Synapse X — Official Bootstrapper & Loader
+# ⚡ Synapse X — Bootstrapper & Loader
 ---
 
 ## 📖 Overview
 
-**Synapse X Bootstrapper** is the official lightweight installer, launcher, and auto-update manager for Synapse X. No more manual archive extractions, missing dependency troubleshooting, or broken file issues — the bootstrapper sets up everything in a single click.
+**Synapse X Bootstrapper** is a lightweight installer, launcher, and automatic update manager for Synapse X. No more manually extracting archives, troubleshooting missing dependencies, or fixing corrupted files—the program handles the entire setup process with a single click.
 
 ### 🌟 Key Features
 * 🚀 **1-Click Setup (Only 260 KB)**: Download a tiny standalone executable that automatically fetches and verifies the latest working build.
 * 🔄 **Smart Auto-Updates**: Seamlessly checks GitHub releases on launch and patches only modified files without overwriting user scripts.
 * 🖥️ **Desktop Shortcut**: Automatically generates a clean desktop shortcut for quick access.
 * 🛡️ **Integrity & Checksum Verification**: Validates downloaded packages before extraction, preventing corrupt files.
-* 💎 **Full Synapse X Power**: Monaco multi-tab code editor, 100% UNC environment compatibility.
-  <img width="1920" height="1014" alt="image" src="https://github.com/user-attachments/assets/74cbf834-2f2f-4f16-a8cd-c734c708e1cf" />
+* 💎 **Full Synapse X Power**: Monaco multi-tab code editor, 98% UNC environment compatibility.
+<img width="1920" height="1035" alt="image" src="https://github.com/user-attachments/assets/c0658c58-c7c5-4c65-9e6a-024c0cfe7b7b" />
+
 
 
 ---
